@@ -19,7 +19,7 @@ function Auth({ onClose, onAuthSuccess }) {
       const endpoint = isLogin ? "login" : "register";
 
       const response = await fetch(
-        `http://localhost:5000/api/auth/${endpoint}`,
+        `${import.meta.env.VITE_API_URL}/api/auth/${endpoint}`,
         {
           method: "POST",
           headers: {

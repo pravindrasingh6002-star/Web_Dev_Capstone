@@ -7,6 +7,8 @@ import Auth from "./components/Auth";
 import MyOrders from "./components/MyOrders";
 
 function App() {
+  const API_URL = import.meta.env.VITE_API_URL;
+
   const [products, setProducts] = useState([]);
   const [cart, setCart] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -18,6 +20,7 @@ function App() {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [availableOnly, setAvailableOnly] = useState(false);
   const [sortBy, setSortBy] = useState("default");
+
 
   const [user, setUser] = useState(() => {
     try {
@@ -35,26 +38,34 @@ function App() {
   const cartRef = useRef(null);
   const productsPerPage = 4;
 
-  const fetchProducts = async () => {
-    try {
-      const response = await fetch("http://localhost:5000/api/products");
 
-      if (!response.ok) {
-        throw new Error("Could not fetch products.");
-      }
-
-      const data = await response.json();
-
-      setProducts(
-        Array.isArray(data) ? data : data.products || []
-      );
-    } catch (err) {
-      console.error(err);
-      setError("Cannot connect to server. Please start your backend.");
-    } finally {
-      setLoading(false);
+const fetchProducts = async () => {
+  try {
+    if (!API_URL) {
+      throw new Error("VITE_API_URL is not configured.");
     }
-  };
+
+    const response = await fetch(`${API_URL}/api/products`);
+
+    if (!response.ok) {
+      throw new Error(`Products API error: ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    setProducts(
+      Array.isArray(data) ? data : data.products || []
+    );
+
+    setError("");
+  } catch (err) {
+    console.error("Products fetching error:", err);
+    setError(err.message || "Cannot connect to server.");
+  } finally {
+    setLoading(false);
+  }
+};
+
 
   useEffect(() => {
     fetchProducts();
@@ -290,22 +301,20 @@ function App() {
     setCheckoutLoading(true);
 
     try {
-      const response = await fetch(
-        "http://localhost:5000/api/orders",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Authorization: `Bearer ${token}`,
-          },
-          body: JSON.stringify({
-            items: cart.map((item) => ({
-              productId: item._id,
-              quantity: item.quantity,
-            })),
-          }),
-        }
-      );
+     const response = await fetch(`${API_URL}/api/orders`, {
+     method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    Authorization: `Bearer ${token}`,
+  },
+  body: JSON.stringify({
+    items: cart.map((item) => ({
+      productId: item._id,
+      quantity: item.quantity,
+    })),
+  }),
+});
+
 
       const data = await response.json();
 

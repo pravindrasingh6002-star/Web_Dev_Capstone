@@ -1,4 +1,7 @@
-const express = require("express");
+const dns = require("dns");
+
+dns.setServers(["1.1.1.1", "8.8.8.8"]);const express = require("express");
+
 const dotenv = require("dotenv");
 const cors = require("cors");
 

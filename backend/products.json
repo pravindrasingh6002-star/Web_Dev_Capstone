@@ -1,0 +1,183 @@
+
+[
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "description": "Wireless headphones with comfortable ear cushions and clear sound.",
+    "price": 2499,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "stock": 15,
+    "brand": "SoundMax"
+  },
+  {
+    "name": "Smart Watch",
+    "description": "Smart watch with fitness tracking and notifications.",
+    "price": 3499,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "stock": 12,
+    "brand": "TechTime"
+  },
+  {
+    "name": "Laptop",
+    "description": "Modern laptop suitable for work, study and entertainment.",
+    "price": 54999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+    "stock": 7,
+    "brand": "TechPro"
+  },
+  {
+    "name": "Smartphone",
+    "description": "Modern smartphone with a high-resolution display.",
+    "price": 24999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+    "stock": 10,
+    "brand": "Nova"
+  },
+  {
+    "name": "Digital Camera",
+    "description": "Digital camera for photography and creative projects.",
+    "price": 32999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "stock": 5,
+    "brand": "PixelPro"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "Mechanical keyboard designed for comfortable typing.",
+    "price": 2999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1581452902040-9e1e6f8b5f7e?auto=format&fit=crop&w=800&q=80",
+    "stock": 9,
+    "brand": "KeyTech"
+  },
+  {
+    "name": "Gaming Mouse",
+    "description": "Precision mouse for gaming and productivity.",
+    "price": 1499,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=80",
+    "stock": 18,
+    "brand": "GamePro"
+  },
+  {
+    "name": "Classic White T-Shirt",
+    "description": "Comfortable everyday cotton-style casual T-shirt.",
+    "price": 699,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+    "stock": 25,
+    "brand": "UrbanWear"
+  },
+  {
+    "name": "Casual Hoodie",
+    "description": "Casual hoodie for comfortable everyday wear.",
+    "price": 1599,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80",
+    "stock": 14,
+    "brand": "UrbanWear"
+  },
+  {
+    "name": "Denim Jeans",
+    "description": "Classic denim jeans for casual outfits.",
+    "price": 1999,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+    "stock": 11,
+    "brand": "DenimCo"
+  },
+  {
+    "name": "Running Sneakers",
+    "description": "Lightweight sneakers suitable for daily walking.",
+    "price": 2799,
+    "category": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "stock": 16,
+    "brand": "RunFlex"
+  },
+  {
+    "name": "Classic Casual Shoes",
+    "description": "Casual shoes for everyday use.",
+    "price": 2299,
+    "category": "Footwear",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=80",
+    "stock": 8,
+    "brand": "StreetStyle"
+  },
+  {
+    "name": "Leather Backpack",
+    "description": "Stylish backpack for carrying daily essentials.",
+    "price": 1899,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+    "stock": 13,
+    "brand": "CarryPro"
+  },
+  {
+    "name": "Classic Sunglasses",
+    "description": "Stylish sunglasses for outdoor use.",
+    "price": 999,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80",
+    "stock": 20,
+    "brand": "SunStyle"
+  },
+  {
+    "name": "Analog Wrist Watch",
+    "description": "Classic wrist watch with a stylish design.",
+    "price": 2199,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80",
+    "stock": 6,
+    "brand": "TimeCraft"
+  },
+  {
+    "name": "Desk Lamp",
+    "description": "Modern desk lamp for studying and working.",
+    "price": 1299,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+    "stock": 10,
+    "brand": "HomeGlow"
+  },
+  {
+    "name": "Water Bottle",
+    "description": "Reusable bottle for everyday hydration.",
+    "price": 499,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80",
+    "stock": 30,
+    "brand": "HydroLife"
+  },
+  {
+    "name": "Coffee Mug",
+    "description": "Minimal ceramic coffee mug for home or office.",
+    "price": 399,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80",
+    "stock": 22,
+    "brand": "HomeGlow"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "description": "Compact wireless earbuds for music and calls.",
+    "price": 1799,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=800&q=80",
+    "stock": 0,
+    "brand": "SoundMax"
+  },
+  {
+    "name": "Travel Duffel Bag",
+    "description": "Spacious travel bag for weekend trips.",
+    "price": 2499,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+    "stock": 0,
+    "brand": "CarryPro"
+  }
+]
